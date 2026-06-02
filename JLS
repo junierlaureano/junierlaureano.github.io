@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junier Laureano Sierra | Portafolio Profesional</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 20px 0;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-bottom: 20px;
+            object-fit: cover;
+            background: #ddd;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .contact-bar {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .contact-bar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 2px solid white;
+            border-radius: 30px;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        .contact-bar a:hover {
+            background: white;
+            color: #667eea;
+        }
+
+        h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            display: inline-block;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 3px solid #667eea;
+        }
+
+        .experience-item h3, .education-item h3 {
+            color: #444;
+            margin-bottom: 5px;
+        }
+
+        .date {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-tag {
+            background: #f0f0f0;
+            padding: 10px 15px;
+            border-radius: 20px;
+            text-align: center;
+            font-weight: 500;
+            transition: transform 0.2s;
+        }
+
+        .skill-tag:hover {
+            transform: translateY(-2px);
+            background: #667eea;
+            color: white;
+        }
+
+        .languages {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .lang-item {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: transform 0.3s;
+            margin-top: 20px;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 40px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="container">
+            <!-- Reemplaza con tu foto -->
+            <img src="https://via.placeholder.com/150" alt="Junier Laureano Sierra" class="profile-img">
+            <h1>Junier Laureano Sierra</h1>
+            <p class="subtitle">Profesional en Gestión de Proyectos | Liderazgo Eclesiástico | Coordinación Administrativa</p>
+            
+            <div class="contact-bar">
+                <a href="mailto:tuemail@ejemplo.com">📧 Email</a>
+                <a href="https://linkedin.com/in/tuusuario" target="_blank">💼 LinkedIn</a>
+                <a href="https://wa.me/tunumero" target="_blank">📱 WhatsApp</a>
+                <a href="https://github.com/tuusuario" target="_blank">🐙 GitHub</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <!-- Sobre Mí -->
+        <div class="card">
+            <h2>🎯 Sobre Mí</h2>
+            <p>
+                Profesional con experiencia en coordinación administrativa, gestión de proyectos y liderazgo 
+                en entornos multiculturales. Especializado en optimización de procesos, comunicación estratégica 
+                y trabajo colaborativo. Comprometido con el desarrollo de equipos y la implementación de 
+                soluciones eficientes en organizaciones de impacto social.
+            </p>
+        </div>
+
+        <!-- Experiencia -->
+        <div class="card">
+            <h2>💼 Experiencia Profesional</h2>
+            
+            <div class="experience-item">
+                <h3>Coordinador de Departamento — ALM / LMS</h3>
+                <div class="date">2023 - Presente</div>
+                <p>
+                    Gestión de operaciones administrativas, coordinación de equipos interdepartamentales, 
+                    seguimiento de proyectos y optimización de procesos de comunicación institucional.
+                </p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Líder Eclesiástico y Coordinador de Juventud</h3>
+                <div class="date">2019 - Presente</div>
+                <p>
+                    Liderazgo de equipos voluntarios, organización de eventos para jóvenes, coordinación 
+                    con líderes distritales y gestión de proyectos comunitarios en múltiples regiones.
+                </p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Coordinación de Proyectos Internacionales</h3>
+                <div class="date">2021 - 2023</div>
+                <p>
+                    Gestión de relaciones con entidades bancarias internacionales, seguimiento de pagos 
+                    transfronterizos y coordinación logística para operaciones en Haití y República Dominicana.
+                </p>
+            </div>
+        </div>
+
+        <!-- Educación -->
+        <div class="card">
+            <h2>🎓 Educación</h2>
+            
+            <div class="education-item">
+                <h3>[Tu Universidad] — [Tu Carrera]</h3>
+                <div class="date">[Año de inicio] - [Año de graduación]</div>
+                <p>[Breve descripción o menciones honoríficas]</p>
+            </div>
+
+            <div class="education-item">
+                <h3>Certificaciones y Formación Continua</h3>
+                <div class="date">Actualidad</div>
+                <p>Gestión de proyectos, liderazgo organizacional, comunicación profesional y herramientas digitales.</p>
+            </div>
+        </div>
+
+        <!-- Habilidades -->
+        <div class="card">
+            <h2>⚡ Habilidades Clave</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">Gestión de Proyectos</div>
+                <div class="skill-tag">Liderazgo de Equipos</div>
+                <div class="skill-tag">Comunicación Estratégica</div>
+                <div class="skill-tag">Coordinación Administrativa</div>
+                <div class="skill-tag">Microsoft Office</div>
+                <div class="skill-tag">Trabajo Multicultural</div>
+                <div class="skill-tag">Resolución de Conflictos</div>
+                <div class="skill-tag">Planificación Logística</div>
+            </div>
+        </div>
+
+        <!-- Idiomas -->
+        <div class="card">
+            <h2>🌍 Idiomas</h2>
+            <div class="languages">
+                <div class="lang-item">🇪🇸 Español — Nativo</div>
+                <div class="lang-item">🇺🇸 Inglés — [Tu nivel]</div>
+                <div class="lang-item">🇫🇷 Francés — [Tu nivel]</div>
+                <!-- Añade más si aplica -->
+            </div>
+        </div>
+
+        <!-- Descargar CV -->
+        <div class="card" style="text-align: center;">
+            <h2>📄 Descargar CV Completo</h2>
+            <p>¿Prefieres el formato tradicional? Descarga mi CV en PDF.</p>
+            <a href="tu-cv.pdf" class="download-btn" download>⬇️ Descargar CV en PDF</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Junier Laureano Sierra | Diseñado con 💙</p>
+    </footer>
+
+</body>
+</html>
